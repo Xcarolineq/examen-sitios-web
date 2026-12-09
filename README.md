@@ -67,7 +67,7 @@
 ### Prototipo de Stitch vs. Sitio en producción
 | Prototipo en Google Stitch | Sitio publicado (`caroline207.ct.ws`) |
 |---|---|
-| ![Prototipo Stitch](img/stitch-prototipo.png) | ![Sitio en Producción](img/PhotoMarkup_20263008_103040.png)
+| ![Prototipo Stitch](img/Screenshot_20261208-222508.png) | ![Sitio en Producción](img/PhotoMarkup_20263008_103040.png)
 
 ### Auditoría Lighthouse en móvil (URL de producción)
 ![Auditoría Lighthouse en verde](img/Screenshot_20261208-222644.png)
