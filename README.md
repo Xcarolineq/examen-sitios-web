@@ -77,7 +77,7 @@
 ![Entorno Local](img/local-sitio.png)
 
 ### Auditoría Lighthouse en móvil (URL de producción)
-![Auditoría Lighthouse en verde](img/lighthouse-movil.png)
+![Auditoría Lighthouse en verde](img/Screenshot_20261208-222644.png)
 
 - **Resultados obtenidos:** SEO `100/100` (Verde), Accesibilidad `100/100` (Verde), Prácticas recomendadas `100/100` (Verde) y Rendimiento en rango verde.
 
