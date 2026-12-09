@@ -5,7 +5,7 @@
 ## 🔗 1. Enlaces directos del proyecto
 
 - **Sitio web en producción:** https://caroline207.ct.ws/
-- **Repositorio público en GitHub:** https://github.com/caroline207/examen-sitios-web *(ajustar si tu usuario es distinto)*
+- **Repositorio público en GitHub:** https://github.com/Xcarolineq/examen-sitios-web
 - **Prototipo de diseño en Stitch:** https://stitch.google.com/projects/6943867892274357012
 - **Auditoría Lighthouse / PageSpeed Insights (Producción):** [https://pagespeed.web.dev/analysis/https-caroline207-ct-ws/jmepbisid6tw4b7s8nbvlv?form_factor=desktop]
 - **Copia de seguridad completa (`.wpress` - All-in-One WP Migration, 432 MB):** [https://drive.google.com/file/d/1fz8Y_d3HS3NcZR3NNqIOZFAAAJg8Plcg/view?usp=drivesdk]
